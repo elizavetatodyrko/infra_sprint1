@@ -2,4 +2,4 @@ IP: 158.160.150.249;
 name_taski: https://myhosting.hopto.org;
 name_kittygram: https://hostkitty.hopto.org;
 login: todyrko.liza@bk.ru;
-password: 031005Tl;
+password: 9091957199;
